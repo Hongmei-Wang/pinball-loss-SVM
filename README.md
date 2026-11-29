@@ -10,13 +10,18 @@ This code can handle both two-class and multi-label problems, where the two-clas
 ## File structure
 ```
 
-©À©¤©¤ Demo.m                 % Main demo script: data loading, training, prediction, evaluation
-©À©¤©¤ fler_pin_enr.m          % Objective and subproblem auxiliary functions
-©À©¤©¤ pin_enr_sdca.m          % Core SDCA training function for the proposed model
-©À©¤©¤ predict_pin_enr.m      % Prediction function for multi-label rank output
-©À©¤©¤ README.md
-©À©¤©¤ X.txt                   % Feature matrix
-©¸©¤©¤ Y.txt                   % Multi-label rank label matrix
+
+Demo.m                 % Main demo script: data loading, training, prediction, evaluation
+
+fler_pin_enr.m          % Objective and subproblem auxiliary functions
+
+pin_enr_sdca.m          % Core SDCA training function for the proposed model
+
+predict_pin_enr.m      % Prediction function for multi-label rank output
+
+ X.txt                   % Feature matrix
+
+Y.txt                   % Multi-label rank label matrix
 
 ## Model overview
 The proposed model combines:
